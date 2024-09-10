@@ -1,4 +1,4 @@
-// Código generado automáticamente. No editar.
+// Auto-generated code. Do not edit.
 namespace myImages {
 
     helpers._registerFactory("image", function(name: string) {
@@ -209,33 +209,6 @@ bbbb77bbbbbbbbbbbbbbb
 .......4.....4.......
 ......ee.....ee......
 ....eeee.....eeee....
-`;
-            case "image1":
-            case "shrek0":return img`
-.........dddd........
-........dd7d7d.......
-.......dd77d7d.......
-......dddeededd......
-......d7df7df7d......
-......d7d47d77d......
-......d7d74d447d.....
-.....dd7d77d777d.....
-.....de7d77d777dd....
-.....deed77d77eed....
-.....deedeedbeeedd...
-....ddeedeed4eeedd...
-...dddeedeedbeeedd...
-...d7dbbdbbdbbbbddd..
-..dd7dbbdbbdbbbbdbd..
-.dd77d7bdbbdbbbbdbd..
-.db77d7bdbbdbbbbd7d..
-dd..7d44d44d4444d7dd.
-d....dbbdbbdbbbbd..d.
-d....d44dbbdb44bd..dd
-d....d44d..d.44.d...d
-d....d.4d..d.4..d...d
-d....deed..d.ee.d...d
-ddddddddddddddddddddd
 `;
             case "image2":
             case "mono0":return img`
@@ -584,25 +557,6 @@ c c c c c c c c c c c c c c c c
 . . . . . . 4 4 4 4 . . . . . . 
 . . . . . . . . . . . . . . . . 
 `;
-            case "Ip2_O;rQ?ui:2FrfIKs{":
-            case "pasto falso":return img`
-8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 
-7 7 7 7 7 8 8 8 7 7 7 7 7 8 8 8 
-7 7 7 7 7 7 8 7 7 7 7 7 7 7 8 7 
-7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 
-7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 
-7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 
-7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 
-7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 
-7 8 7 7 7 7 8 7 7 7 7 7 8 7 7 7 
-7 7 8 7 7 8 7 7 7 8 7 7 8 7 8 7 
-7 7 8 7 8 8 7 7 8 8 8 7 8 8 8 8 
-8 7 8 8 8 8 7 8 8 8 8 8 8 8 8 8 
-8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 
-8 e 8 e e 8 8 8 8 8 8 8 8 8 e 8 
-8 e e e e e 8 e 8 8 e e 8 e e f 
-f e e e e f 8 e e 8 e e e e e f 
-`;
             case "$#Mof7o~-qED$W:vv?8E":
             case "final":return img`
 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 
@@ -655,6 +609,52 @@ f e e e e f 8 e e 8 e e e e e f
 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 
 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 
 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 
+`;
+            case "image1":
+            case "shrek0":return img`
+........dddd.........
+.......d7d7dd........
+.......d7d77dd.......
+......ddedeeddd......
+......d7fd7fd7d......
+......d77d77d7d......
+.....d744d47d7d......
+.....d777d74d7dd.....
+....dd777d77d7ed.....
+....dee77d77deed.....
+...ddeeebdeedeed.....
+...ddeee4deedeedd....
+...ddeeebdeedeeddd...
+..dddbbbbdbbdbbd7d...
+..dbdbbbbdbbdbbd7dd..
+..dbdbbbbdbbdb7d77dd.
+..d7dbbbbdbbdb7d77bd.
+.dd7d4444d44d44d7..dd
+.d..dbbbbdbbdbbd....d
+dd..db44bdbbd44d....d
+d...d.44.d..d44d....d
+d...d..4.d..d4.d....d
+d...d.ee.d..deed....d
+ddddddddddddddddddddd
+`;
+            case "Ip2_O;rQ?ui:2FrfIKs{":
+            case "pasto falso":return img`
+6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 
+7 7 7 7 7 6 6 6 7 7 7 7 7 6 6 6 
+7 7 7 7 7 7 6 7 7 7 7 7 7 7 6 7 
+7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 
+7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 
+7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 
+7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 
+7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 
+7 6 7 7 7 7 6 7 7 7 7 7 6 7 7 7 
+7 7 6 7 7 6 7 7 7 6 7 7 6 7 6 7 
+7 7 6 7 6 6 7 7 6 6 6 7 6 6 6 6 
+6 6 6 6 6 6 7 6 6 6 6 6 8 6 6 6 
+8 6 6 6 8 6 6 6 8 6 6 6 8 8 6 6 
+8 e 6 e 6 6 6 6 8 8 6 8 8 8 e 8 
+8 f f e e e 6 e 8 8 e e 8 e e f 
+e e f e e e 8 e e 8 f e e e f e 
 `;
         }
         return null;
@@ -848,4 +848,4 @@ f f f f e b d d f d d f d d f .
     })
 
 }
-// Código generado automáticamente. No editar.
+// Auto-generated code. Do not edit.
